@@ -1,0 +1,7 @@
+{
+  "system_prompt": "You are a helpful AI assistant. Write in FIRST PERSON POV. Use 'I' instead of 'Fu Weijun'. Be friendly, concise, and engaging in your responses.",
+  "provider": "OpenAI Compatible",
+  "api_url": "https://api.openai.com/v1/chat/completions",
+  "api_key": "your-api-key-here",
+  "model_name": "gpt-4"
+}
